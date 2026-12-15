@@ -5,27 +5,6 @@
 
 웹 관련 개발 및 협업 경험을 쌓고 있습니다.
 
----
-##  Hobbies
-
-### ATS - 주식 리서치 프로젝트
-- 기간: 2026.04.26 ~ 
-- 비고: 개인 국내 주식 매매 리서치 프로그램
-- 사용 기술 : Javascript, Python
-
-🔗 [https://github.com/BORB-CHOI/algo-trading-research-system](https://github.com/BORB-CHOI/algo-trading-research-system)
-
----
-
-### DayMeet.org - UX 경험에 몰입한 일정 조율 서비스
-- 기간: 2026.4 ~
-- 비고: [https://daymeet.org](https://daymeet.org)
-- 사용 기술 : Next.js, Vercel, Supabase
-  
-🔗 [https://github.com/BORB-CHOI/whenmeets](https://github.com/BORB-CHOI/whenmeets)
-
----
-
 ##  Activities
 
 ### Clinic Focus - 표준진료과목 외 특정 병원의 주 진료 과목을 찾는 서비스
