@@ -5,27 +5,3 @@
 
 웹 관련 개발 및 협업 경험을 쌓고 있습니다.
 
-##  Activities
-
-### Clinic Focus - 표준진료과목 외 특정 병원의 주 진료 과목을 찾는 서비스
-- 기간: 2026.5 – 2026.6
-- 역할: Backend + AWS
-- 비고: 정규 교과목 'AWS 실전프로젝트'수업 내 프로젝트 활동
-- 사용 기술 : FastAPI(Python), AWS Bedrock Titan V2, S3, DynamoDB, EC2
-  
-🔗 [https://github.com/BORB-CHOI/clinic-focus](https://github.com/BORB-CHOI/clinic-focus)
-
----
-
-### Crawlimmer - 크롤링 사이트 자유등록 및 갱신 알림 관리 앱
-- 기간: 2025.10 – 2025.11
-- 역할: Frontend + Backend
-- 비고: 정규 교과목 '모바일 프로그래밍'수업 내 프로젝트 활동
-- 사용 기술 : Android Studio(Java), FastAPI(Python)
-  
-🔗 [https://github.com/2025-2-2-6](https://github.com/2025-2-2-6)
-
----
-
-
-
